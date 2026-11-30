@@ -38,5 +38,10 @@
   },
   "advisorModel": "opus",
   "theme": "auto",
-  "editorMode": "vim"
+  "editorMode": "vim",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "autoCompactWindow": 400000
+    }
+  }
 }
