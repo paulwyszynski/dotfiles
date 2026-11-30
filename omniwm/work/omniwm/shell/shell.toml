@@ -1,0 +1,26 @@
+
+[profiles]
+
+[profiles.default]
+center = ["workspaces"]
+leading = []
+theme = "catppuccin"
+trailing = []
+
+[profiles.default.widgets]
+
+[profiles.default.widgets.workspaces]
+occupiedBackground = false
+
+[profiles.default.workspaceBar]
+backgroundOpacity = 0.0
+fullWidth = false
+height = 28.0
+hideEmptyWorkspaces = true
+notificationBadges = "off"
+reserveLayoutSpace = true
+showItemBackgrounds = false
+solidBlackBackground = false
+systemStatsButton = false
+transparentBackground = false
+yOffset = 10.0
