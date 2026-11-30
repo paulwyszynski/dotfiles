@@ -22,3 +22,8 @@ hash = "5bb0bfab901d3601c370eafdd66edd31"
 use = "yazi-rs/flavors:catppuccin-macchiato"
 rev = "20b47bf"
 hash = "5b1bf96d1cba26376087c37de993c517"
+
+[[flavor.deps]]
+use = "bennyyip/gruvbox-dark"
+rev = "71b03f6"
+hash = "fc8fb278e5e1ede76b7a57c76a6db28b"

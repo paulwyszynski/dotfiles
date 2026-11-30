@@ -1,0 +1,107 @@
+# https://github.com/JanDeDobbeleer/oh-my-posh
+# Gruvbox (dark) palette — https://gruvbox.org/
+
+version = 3
+final_space = true
+
+[palette]
+blue = '#83A598'
+aqua = '#8EC07C'
+yellow = '#FABD2F'
+gray = '#928374'
+fg = '#EBDBB2'
+red = '#FB4934'
+
+[upgrade]
+source = 'cdn'
+interval = '168h'
+auto = false
+notice = false
+
+[transient_prompt]
+background = "transparent"
+foreground = "p:fg"
+template = "{{.Folder}} -> "
+
+[[blocks]]
+type = 'prompt'
+alignment = 'left'
+
+[[blocks.segments]]
+template = '{{.Icon}} '
+foreground = 'p:fg'
+type = 'os'
+style = 'plain'
+
+[[blocks.segments]]
+template = "\uea83 {{ .PWD }}"
+foreground = 'p:yellow'
+type = 'path'
+style = 'plain'
+
+[[blocks.segments]]
+template = " {{ .UpstreamIcon }}{{ .HEAD }}{{if .BranchStatus }} {{ .BranchStatus }}{{ end }}{{ if .Working.Changed }} \uf044 {{ .Working.String }}{{ end }}{{ if and (.Working.Changed) (.Staging.Changed) }} |{{ end }}{{ if .Staging.Changed }} \uf046 {{ .Staging.String }}{{ end }}{{ if gt .StashCount 0 }} \ueb4b {{ .StashCount }}{{ end }}"
+foreground = 'p:aqua'
+type = 'git'
+style = 'plain'
+
+[blocks.segments.properties]
+branch_icon = ' '
+cherry_pick_icon = ' '
+commit_icon = ' '
+fetch_status = true
+fetch_upstream_icon = true
+merge_icon = ' '
+no_commits_icon = ' '
+rebase_icon = ' '
+revert_icon = ' '
+tag_icon = ' '
+github_icon = ' '
+
+[[blocks.segments]]
+type = "status"
+style = "plain"
+foreground = "p:red"
+template = "  Error: {{ .Code }}"
+
+[blocks.segments.properties]
+always_enabled = false
+
+[[blocks.segments]]
+type = "text"
+style = "plain"
+template = "\n↳"
+
+[[blocks]]
+type = "rprompt"
+
+[[blocks.segments]]
+type = "shell"
+style = "plain"
+foreground = "p:gray"
+background = "transparent"
+template = "\uf489 {{ .Name }}"
+
+[[blocks.segments]]
+type = "executiontime"
+style = "plain"
+foreground = "p:gray"
+background = "transparent"
+template = " {{ .FormattedMs }} "
+
+[blocks.segments.properties]
+threshold = 5000
+
+[[blocks.segments]]
+foreground = "p:blue"
+template = " {{ .CurrentDate | date .Format }} "
+style = "plain"
+type = "time"
+
+[blocks.segments.properties]
+time_format = "3:04PM"
+
+[secondary_prompt]
+background = "transparent"
+foreground = "p:blue"
+template = "->"

@@ -167,14 +167,14 @@ export EDITOR="$HOMEBREW_PREFIX/bin/nvim"
 export ANDROID_HOME="$HOME/Library/Android/sdk"
 export ANDROID_SDK="$ANDROID_HOME"
 export DYLD_FALLBACK_LIBRARY_PATH="$(brew --prefix)/lib:$DYLD_FALLBACK_LIBRARY_PATH"
-export BAT_THEME="Catppuccin Macchiato"
+export BAT_THEME="gruvbox-dark"
 export NULLCMD=bat
 export OBSIDIAN_VAULT="$HOME/Dev/Git/SecondBrain/obsidian/Paulaner/"
 export FZF_DEFAULT_OPTS=" \
-  --color=bg+:#363a4f,bg:#24273a,spinner:#f4dbd6,hl:#ed8796 \
-  --color=fg:#cad3f5,header:#ed8796,info:#c6a0f6,pointer:#f4dbd6 \
-  --color=marker:#b7bdf8,fg+:#cad3f5,prompt:#c6a0f6,hl+:#ed8796 \
-  --color=selected-bg:#494d64 \
+  # --color=bg+:#363a4f,bg:#24273a,spinner:#f4dbd6,hl:#ed8796 \
+  # --color=fg:#cad3f5,header:#ed8796,info:#c6a0f6,pointer:#f4dbd6 \
+  # --color=marker:#b7bdf8,fg+:#cad3f5,prompt:#c6a0f6,hl+:#ed8796 \
+  # --color=selected-bg:#494d64 \
   --multi \
   --height 50% \
   --bind 'ctrl-d:preview-page-down' \
@@ -341,7 +341,7 @@ spf() {
     export SPF_LAST_DIR="$HOME/Library/Application Support/superfile/lastdir"
   fi
 
-  command spf "$@"
+  TERM_PROGRAM=ghostty command spf "$@"
 
   [ ! -f "$SPF_LAST_DIR" ] || {
     . "$SPF_LAST_DIR"
@@ -362,5 +362,5 @@ eval $(thefuck --alias fuck)
 # Oh-my-posh
 if [ "$TERM_PROGRAM" != "Apple_Terminal" ]; then
   # eval "$(oh-my-posh init zsh)"
-  eval "$(oh-my-posh init zsh --config "$HOME"/.config/oh-my-posh/catppuccin.omp.toml)"
+  eval "$(oh-my-posh init zsh --config "$HOME"/.config/oh-my-posh/gruvbox.omp.toml)"
 fi
