@@ -9,16 +9,16 @@ gui:
   language: auto # one of 'auto' | 'en' | 'zh' | 'pl' | 'nl' | 'ja' | 'ko'
   timeFormat: 02 Jan 06 15:04 MST # https://pkg.go.dev/time#Time.Format
   theme:
-    activeBorderColor: ['#b8bb26', bold]
-    inactiveBorderColor: ['#a89984']
-    optionsTextColor: ['#83a598']
-    selectedLineBgColor: ['#3c3836']
-    selectedRangeBgColor: ['#3c3836']
-    cherryPickedCommitBgColor: ['#504945']
-    cherryPickedCommitFgColor: ['#83a598']
-    unstagedChangesColor: ['#fb4934']
-    defaultFgColor: ['#ebdbb2']
-    searchingActiveBorderColor: ['#fabd2f']
+    activeBorderColor: ['#f5a97f', bold]
+    inactiveBorderColor: ['#a5adcb']
+    optionsTextColor: ['#8aadf4']
+    selectedLineBgColor: ['#363a4f']
+    selectedRangeBgColor: ['#363a4f']
+    cherryPickedCommitBgColor: ['#494d64']
+    cherryPickedCommitFgColor: ['#8aadf4']
+    unstagedChangesColor: ['#ed8796']
+    defaultFgColor: ['#cad3f5']
+    searchingActiveBorderColor: ['#eed49f']
     authorColors:
       Paul Wyszynski: white
   commitLength:
