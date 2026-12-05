@@ -36,12 +36,14 @@
       }
     }
   },
-  "advisorModel": "opus",
-  "theme": "auto",
-  "editorMode": "vim",
   "modelSettings": {
     "claude-opus-5-5": {
       "autoCompactWindow": 400000
     }
-  }
+  },
+  "advisorModel": "opus",
+  "theme": "auto",
+  "editorMode": "vim",
+  "agentPushNotifEnabled": true,
+  "inputNeededNotifEnabled": true
 }
