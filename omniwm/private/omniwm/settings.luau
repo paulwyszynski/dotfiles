@@ -95,6 +95,7 @@ local settings: OmniWMSettings = {
     },
     appearance = {
         tabRailAppIcons = false,
+        tabRailMode = "overlay",
     },
     borders = {
         color = {
@@ -110,6 +111,9 @@ local settings: OmniWMSettings = {
             radius = 8,
         },
         width = 5,
+        inactiveWindowDimming = {
+            enabled = false,
+        },
     },
     clipboard = {
         historyEnabled = false,
@@ -1144,7 +1148,7 @@ local settings: OmniWMSettings = {
             id = "rescueOffscreenWindows",
         },
         {
-            binding = "Option+Shift+F",
+            binding = "Unassigned",
             id = "toggleFocusedWindowFloating",
         },
         {
